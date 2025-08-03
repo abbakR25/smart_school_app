@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admin Dashboard</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+
+  <!-- Sidebar -->
+  <div class="flex min-h-screen">
+    <aside class="w-64 bg-gray-900 text-white flex flex-col p-6">
+      <h2 class="text-2xl font-bold mb-6">Admin Panel</h2>
+      <nav class="flex flex-col space-y-4">
+        <a href="#" class="hover:bg-gray-800 p-2 rounded">Dashboard</a>
+        <a href="#" class="hover:bg-gray-800 p-2 rounded">Manage Users</a>
+        <a href="#" class="hover:bg-gray-800 p-2 rounded">Classes</a>
+        <a href="#" class="hover:bg-gray-800 p-2 rounded">Reports</a>
+        <a href="#" class="hover:bg-gray-800 p-2 rounded">System Logs</a>
+        <a href="#" class="hover:bg-gray-800 p-2 rounded">Settings</a> <!-- New Settings Link -->
+        <a href="file:///Users/macbookair/school_app/templates/login.html" class="hover:bg-gray-800 p-2 rounded">Logout</a>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 p-8">
+      <h1 class="text-3xl font-bold mb-6 text-gray-800">Welcome, Admin 👋</h1>
+
+      <!-- Stats Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+        <div class="bg-white shadow-lg rounded-xl p-6">
+          <h3 class="text-xl font-semibold text-gray-700">Total Users</h3>
+          <p class="text-4xl font-bold text-indigo-700 mt-2">0</p>
+        </div>
+        <div class="bg-white shadow-lg rounded-xl p-6">
+          <h3 class="text-xl font-semibold text-gray-700">Active Classes</h3>
+          <p class="text-4xl font-bold text-indigo-700 mt-2">0</p>
+        </div>
+        <div class="bg-white shadow-lg rounded-xl p-6">
+          <h3 class="text-xl font-semibold text-gray-700">System Uptime</h3>
+          <p class="text-4xl font-bold text-indigo-700 mt-2">99.9%</p>
+        </div>
+      </div>
+
+      <!-- Recent Activity -->
+      <div class="bg-white shadow rounded-xl p-6">
+        <h2 class="text-2xl font-bold text-gray-700 mb-4">Recent Admin Activity</h2>
+        <ul class="space-y-3">
+          <li class="border-b pb-2">👤 Added new teacher: Mrs. null</li>
+          <li class="border-b pb-2">📁 Updated curriculum data for Class null</li>
+          <li class="border-b pb-2">⚙️ System maintenance completed on null</li>
+        </ul>
+      </div>
+    </main>
+  </div>
+
+</body>
+</html>
